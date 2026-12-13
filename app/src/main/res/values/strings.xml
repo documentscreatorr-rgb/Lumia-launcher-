@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Lumia Tiles</string>
+    <string name="start_screen_title">start</string>
+    <string name="all_apps_title">apps</string>
+    <string name="pin_to_start">pin to start</string>
+    <string name="unpin_tile">unpin</string>
+    <string name="resize_tile">resize</string>
+    <string name="theme_studio_title">theme studio</string>
+    <string name="lock_screen_hint">slide up to unlock</string>
+    <string name="search_apps_hint">search apps</string>
+</resources>

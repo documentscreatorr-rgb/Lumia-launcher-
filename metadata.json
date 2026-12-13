@@ -1,0 +1,6 @@
+{
+  "name": "Lumia Tiles",
+  "description": "Interactive Metro live tile theme experience with 3D touch tilt, parallax wallpapers, accent color studio, and lock screen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

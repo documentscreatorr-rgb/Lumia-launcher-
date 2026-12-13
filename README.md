@@ -1,11 +1,23 @@
-<div align="center">
+# Lumia Tiles
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A Windows Phone / Lumia Metro home launcher for Android 7.0+ (API 24+) featuring 3D touch-tilt Live Tiles, parallax wallpapers, 21 Lumia accent colors, an A–Z All Apps drawer, Lock Screen preview, built-in Metro Hubs, and a SuperVOOC flash charging animation.
 
-  <h1>Built with AI Studio</h2>
+## Building an APK on GitHub
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+This repository includes a ready-to-run GitHub Actions workflow (`.github/workflows/build-apk.yml`) that builds an installable APK automatically.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### 1. Download a Debug APK (Zero Setup)
+1. Push this project to GitHub.
+2. Open the **Actions** tab in your GitHub repository.
+3. Click the **Build Android APK** workflow run (or click **Run workflow** manually).
+4. Download **LumiaTiles-debug-apk** from the **Artifacts** section and unzip `app-debug.apk` onto your Android 7.0+ device.
 
-</div>
+### 2. Optional: Build a Signed Release APK
+To also generate `app-release.apk` automatically on GitHub, add these repository secrets under **Settings → Secrets and variables → Actions**:
+
+- `KEYSTORE_BASE64`: Base64-encoded contents of your release keystore (`my-upload-key.jks`, key alias `upload`)
+- `STORE_PASSWORD`: Keystore password
+- `KEY_PASSWORD`: Key password
+
+### 3. Automatic GitHub Releases
+Push a version tag (for example `v1.0.0`) to automatically create a GitHub Release with the built APK(s) attached.
